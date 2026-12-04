@@ -2,7 +2,7 @@
 
 Computer vision researcher working on efficient models, robust perception, and explainable AI.
 
-**[Download the current CV](Syeda_Fiza_CV.pdf)** · [Research portfolio](https://syeda-fiza-rubab-research.castchoi.chatgpt.site/) · [Google Scholar](https://scholar.google.com/citations?user=yjZpZX4AAAAJ&hl=en)
+**[Download the current CV](Syeda_Fiza_CV.pdf)** · [Research portfolio](https://fizasyed-code.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=yjZpZX4AAAAJ&hl=en)
 
 I am a Ph.D. candidate at Yeungnam University, South Korea. I have **successfully defended my dissertation**, with degree completion expected in **February 2027**. I am available for postdoctoral and research opportunities from **March 2027**.
 
